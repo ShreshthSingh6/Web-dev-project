@@ -23,23 +23,12 @@
 4. **Interactive Student Marks Calculator:** Captures student name and 5 subject marks, validates input ranges (`0–100`), computes total, percentage, and conditional grade via `addEventListener()`, and updates the DOM dynamically.
 5. **Personal Portfolio Website:** Responsive portfolio with organized `css/`, `js/`, and `images/` folders, featuring Introduction, Skills, Projects, and Contact sections plus dark/light theme persistence and form validation.
 
-**Live Portfolio URL:** `[Add your Netlify or Vercel link here after deploying Practical 5]`
+**Live Portfolio URL:** https://web-dev-project-navy.vercel.app
 
-## Remaining Steps (Before Final Submission)
-
-- Create a public GitHub repository named `web-development-lab` under `ShreshthSingh6` (so all Practical 5 project links resolve automatically).
-- Add your live Netlify or Vercel URL above after deploying Practical 5.
+**GitHub Repository:** https://github.com/ShreshthSingh6/Web-dev-project
 
 ## Deployment Guide (Practical 5)
 
-1. Initialize Git and push all folders to a public GitHub repository:
-   ```bash
-   git init
-   git add .
-   git commit -m "Add Web Development Lab practicals 1 to 5"
-   git branch -M main
-   git remote add origin https://github.com/ShreshthSingh6/web-development-lab.git
-   git push -u origin main
-   ```
-2. On **Netlify** or **Vercel**, import your GitHub repository and set the **Publish / Root Directory** to `Practical-5-Personal-Portfolio`.
-3. Deploy and verify the live URL (images, navigation links, dark mode toggle, and mobile layout), then paste the live link into this `README.md`.
+1. Upload the `Shreshth_project` folder to the public GitHub repository [Web-dev-project](https://github.com/ShreshthSingh6/Web-dev-project).
+2. On **Vercel**, import the repository and set the **Root Directory** to `Shreshth_project/Practical-5-Personal-Portfolio`. Leave the framework preset as **Other** and the build command empty.
+3. Deploy (or **Redeploy** if the Root Directory was changed later) and verify the live URL: images, navigation links, dark mode toggle, and mobile layout.
