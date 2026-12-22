@@ -56,7 +56,7 @@ copyEmailBtn.addEventListener("click", async () => {
   }, 2000);
 });
 
-// Client-side contact form validation
+// Contact form: validate, then open the visitor's email app with the message filled in
 contactForm.addEventListener("submit", (event) => {
   event.preventDefault();
 
@@ -78,7 +78,11 @@ contactForm.addEventListener("submit", (event) => {
     return;
   }
 
-  formFeedback.textContent = `Thanks, ${name}! Your message has been validated locally.`;
+  const recipient = emailLink.textContent.trim();
+  const subject = encodeURIComponent(`Portfolio message from ${name}`);
+  const body = encodeURIComponent(`${message}\n\nFrom: ${name}\nEmail: ${email}`);
+  window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+
+  formFeedback.textContent = `Thanks, ${name}! Press send in your email app to finish. If it didn't open, email me at ${recipient}.`;
   formFeedback.classList.add("success");
-  contactForm.reset();
 });
