@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calculator-shell">
+    <header class="calc-header">
+      <h1>Student Marks Calculator</h1>
+      <p>Enter student details and marks (0&ndash;100) across five subjects to compute total, percentage, and grade.</p>
+    </header>
+
+    <form id="marks-form" novalidate>
+      <div class="field-group">
+        <label for="student-name">Student Name</label>
+        <input type="text" id="student-name" placeholder="e.g., Shreshth Singh" autocomplete="name">
+      </div>
+
+      <div class="subjects-grid">
+        <div class="field-group">
+          <label for="sub-1">Web Development (0&ndash;100)</label>
+          <input type="number" id="sub-1" class="subject-mark" min="0" max="100" step="0.01" placeholder="0 - 100">
+        </div>
+
+        <div class="field-group">
+          <label for="sub-2">Engineering Mathematics (0&ndash;100)</label>
+          <input type="number" id="sub-2" class="subject-mark" min="0" max="100" step="0.01" placeholder="0 - 100">
+        </div>
+
+        <div class="field-group">
+          <label for="sub-3">Problem Solving in C (0&ndash;100)</label>
+          <input type="number" id="sub-3" class="subject-mark" min="0" max="100" step="0.01" placeholder="0 - 100">
+        </div>
+
+        <div class="field-group">
+          <label for="sub-4">Digital Electronics (0&ndash;100)</label>
+          <input type="number" id="sub-4" class="subject-mark" min="0" max="100" step="0.01" placeholder="0 - 100">
+        </div>
+
+        <div class="field-group full-width">
+          <label for="sub-5">Communication Skills (0&ndash;100)</label>
+          <input type="number" id="sub-5" class="subject-mark" min="0" max="100" step="0.01" placeholder="0 - 100">
+        </div>
+      </div>
+
+      <p id="error-message" class="error-message" role="alert" aria-live="polite"></p>
+
+      <div class="actions">
+        <button type="button" id="calculate-btn" class="btn-primary">Calculate</button>
+        <button type="button" id="reset-btn" class="btn-secondary">Reset</button>
+      </div>
+    </form>
+
+    <section id="result-card" class="result-card hidden" aria-live="polite">
+      <h2>Result Summary</h2>
+      <div class="result-grid">
+        <div class="result-item">
+          <span class="label">Student Name</span>
+          <strong id="out-name"></strong>
+        </div>
+        <div class="result-item">
+          <span class="label">Total Marks</span>
+          <strong id="out-total"></strong>
+        </div>
+        <div class="result-item">
+          <span class="label">Percentage</span>
+          <strong id="out-percentage"></strong>
+        </div>
+        <div class="result-item">
+          <span class="label">Grade</span>
+          <strong id="out-grade" class="grade-pill"></strong>
+        </div>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
